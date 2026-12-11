@@ -12,6 +12,15 @@ here (`.github/changelog-notes.sh`).
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-12-11
+
+### Fixed
+
+- The Linux build (the plugins and the standalone) is made on Ubuntu 24.04
+  again: built on GitHub's newest Ubuntu, it asked for glibc 2.43 and did
+  not load on older systems. It now runs with glibc 2.39 or later
+  (Ubuntu 24.04, Debian 13 and later).
+
 ## [0.2.0] - 2026-11-28
 
 ### Added
@@ -64,6 +73,7 @@ here (`.github/changelog-notes.sh`).
 
 First release.
 
-[Unreleased]: https://github.com/odoare/ModalDish/compare/v0.2.0...HEAD
+[Unreleased]: https://github.com/odoare/ModalDish/compare/v0.2.1...HEAD
+[0.2.1]: https://github.com/odoare/ModalDish/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/odoare/ModalDish/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/odoare/ModalDish/releases/tag/v0.1.0
