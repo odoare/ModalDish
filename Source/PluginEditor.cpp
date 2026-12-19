@@ -12,7 +12,7 @@
 
 //==============================================================================
 ModalDishAudioProcessorEditor::ModalDishAudioProcessorEditor (ModalDishAudioProcessor& p)
-    : AudioProcessorEditor (&p), processor (p)
+    : fxme::ScalableEditor (p, fem::appProperties()), processor (p)
 {
     setLookAndFeel (&lnf);
     // The plate takes 1..4 / a..h to place a pickup or a source under the
@@ -99,9 +99,12 @@ ModalDishAudioProcessorEditor::ModalDishAudioProcessorEditor (ModalDishAudioProc
     tipsButton.onClick = [this] { setTooltipsEnabled (tipsButton.getToggleState()); };
     setTooltipsEnabled (processor.editorState.tooltips);
 
+    gearButton.setAccent (fem::theme::accent);
+
     topBar.setRightControls ({ { &presetBar, 260 },
                                { &presetsButton, 22 },
                                { &tipsButton, 24 },
+                               { &gearButton, 24 },
                                { &infoButton, 26 } });
 
     addChildComponent (presetOverlay);

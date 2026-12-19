@@ -14,7 +14,7 @@ fxme_dependency(JUCE https://github.com/juce-framework/JUCE 9.0.4 SHALLOW)
 # FxmeTools brings the FEM code (core/FxmeTools/acoustics) and the FxmeNet
 # bridge (FxmeTools/net/NetBridge.h).
 fxme_dependency(FxmeTools https://github.com/odoare/FxmeTools
-    b2b4e458baa55b7dc80f122f036089311da7c712)
+    )
 # CLAP format (fxmetools_add_clap). Its last tag predates JUCE 9 support:
 # pinned to a commit. Brings the clap and clap-helpers submodules along.
 fxme_dependency(ClapJuceExtensions https://github.com/free-audio/clap-juce-extensions

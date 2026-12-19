@@ -530,6 +530,11 @@ The eigensolver computation is still there as the fallback, and runs in the back
 
 ## Building
 
+On Linux, `make` builds the plugins (Release, in `build/`) and `make install`
+copies them in: VST3 to `~/.vst3`, CLAP to `~/.clap`, the standalone app to `~/bin`. `make uninstall`
+removes them. The rest of this section is the plain CMake build that the
+Makefile wraps.
+
 JUCE 9, FxmeTools and clap-juce-extensions are resolved by
 `cmake/FxmeDeps.cmake`. Locally, sibling clones next to the repo win
 (`../JUCE`, `../FxmeTools`, `../clap-juce-extensions`). Otherwise, or with

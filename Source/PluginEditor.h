@@ -25,6 +25,7 @@
 #include "PluginProcessor.h"
 #include "Theme.h"
 #include "Tooltips.h"
+#include "AppSettings.h"
 #include "Components/ShapeCanvas.h"
 #include "Components/PlatePointPanel.h"
 #include "Components/PointToggle.h"
@@ -37,7 +38,7 @@
 #include <FxmeTools/components/SplashOverlay.h>
 
 //==============================================================================
-class ModalDishAudioProcessorEditor : public juce::AudioProcessorEditor,
+class ModalDishAudioProcessorEditor : public fxme::ScalableEditor,   // the GUI size, behind the gear
                                      private juce::Timer,
                                      private juce::ChangeListener
 {
@@ -221,6 +222,8 @@ private:
     /** Beside the info button, being the same kind of thing: one opens the
         page of help, the other says whether the controls explain themselves. */
     juce::TextButton tipsButton { "?" };
+    /** Settings: the GUI size (machine-wide, every open window follows). */
+    fxme::GuiScaleGearButton gearButton { fem::appProperties() };
     fxme::SplashOverlay splash;
     fxme::PresetBarComponent presetBar { processor.getPresetManager() };
     TriangleButton presetsButton;
